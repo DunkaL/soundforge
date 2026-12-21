@@ -14,13 +14,9 @@
 
 ## Screenshots
 
-| Home feed | Profile |
-| --- | --- |
-| <img src="docs/screenshots/home.JPG" width="480" alt="Home feed with track grid and audio player"> | <img src="docs/screenshots/profile.JPG" width="480" alt="User profile with tabs"> |
-
-**Sign in**
-
-<img src="docs/screenshots/login.JPG" width="720" alt="Sign in screen">
+| Home feed | Profile | Sign in |
+| :---: | :---: | :---: |
+| [![Home feed with track grid and audio player](docs/screenshots/home.JPG)](docs/screenshots/home.JPG) | [![User profile with tabs](docs/screenshots/profile.JPG)](docs/screenshots/profile.JPG) | [![Sign in screen](docs/screenshots/login.JPG)](docs/screenshots/login.JPG) |
 
 ## Features
 
