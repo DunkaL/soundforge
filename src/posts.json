@@ -1,20 +1,16 @@
 {
-    "posts": [
-        {
-            "url": "/audio/audio.mp3",
-            "cover": "https://i.ytimg.com/vi/kb7kv9jHCiA/maxresdefault.jpg",
-            "title": "Dying Breed",
-            "artist": [
-                "Polo G"
-            ]
-        }, 
-        {
-            "url": "/audio/audio.mp3",
-            "cover": "https://avatars.yandex.net/get-music-content/2427101/93ad7ec3.a.10708083-1/200x200",
-            "title": "Kiss and Make up",
-            "artist": [
-                "Dua Lipa"
-            ]
-        }
-    ]
+	"posts": [
+		{
+			"url": "/audio/audio.mp3",
+			"cover": "/img/maxresdefault.jpg",
+			"title": "Dying Breed",
+			"artist": ["Polo G"]
+		},
+		{
+			"url": "/audio/audio.mp3",
+			"cover": "/img/200x200.webp",
+			"title": "Kiss and Make up",
+			"artist": ["Dua Lipa"]
+		}
+	]
 }

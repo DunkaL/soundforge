@@ -1,0 +1,78 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Иван",
+      "email": "user@example.com",
+      "password": "password123",
+      "age": 24,
+      "genre": "Рэп",
+      "photo": "/bom/img1.jpg",
+      "created_at": "2020-01-15",
+      "token": "mock-token-1"
+    },
+    {
+      "id": 2,
+      "name": "Мария",
+      "email": "maria@example.com",
+      "password": "password123",
+      "age": 21,
+      "genre": "Поп",
+      "photo": "/bom/img2.jpg",
+      "created_at": "2020-03-02",
+      "token": "mock-token-2"
+    }
+  ],
+  "songs": [
+    {
+      "id": 1,
+      "name": "Dying Breed",
+      "author": ["Polo G"],
+      "photo": "/bom/img1.jpg",
+      "source": "/audio/audio.mp3"
+    },
+    {
+      "id": 2,
+      "name": "Kiss and Make up",
+      "author": ["Dua Lipa"],
+      "photo": "/bom/img2.jpg",
+      "source": "/audio/audio2.mp3"
+    },
+    {
+      "id": 3,
+      "name": "Демо-трек",
+      "author": ["SoundForge"],
+      "photo": "/bom/img3.jpg",
+      "source": "/audio/audio3.mp3"
+    },
+    {
+      "id": 4,
+      "name": "Ещё один трек",
+      "author": ["SoundForge"],
+      "photo": "/bom/img4.jpg",
+      "source": "/audio/audio.mp3"
+    }
+  ],
+  "posts": [
+    {
+      "id": 1,
+      "title": "Dying Breed",
+      "cover": "/bom/img1.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Kiss and Make up",
+      "cover": "/bom/img2.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Демо-трек",
+      "cover": "/bom/img3.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Ещё один трек",
+      "cover": "/bom/img4.jpg"
+    }
+  ]
+}
